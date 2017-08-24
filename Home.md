@@ -1,1 +1,1 @@
-### Welcome to the FoxEngine wiki! ###
+### Добро пожаловать на русскоязычную Wiki игрового движка Novel Fox Engine! ###  
