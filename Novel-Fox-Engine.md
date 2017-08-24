@@ -1,5 +1,5 @@
 ### Добро пожаловать на официальную русскоязычную Wiki Novel Fox Engine! ###
-
+![](https://4.downloader.disk.yandex.ru/disk/a4657381890c6a3f23d36c81f780ad83c658cfcee7f1191d4b8bb844857e3cbd/599ec426/mrlcESqlo76r9fHWVJ4L_saIioX95KGvrVv6Ulc3V2NNA6ySkFLDuUGgxFbcrxLN5ZSiFc9zYyb1cRHzJG_b8g%3D%3D?uid=0&filename=logo.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=223411&hid=0cb6e89367be6cab7994e67132085a5a&media_type=image&tknv=v2&etag=658821e4c976792a449e5508ed317376)
 **Novel Fox Engine** - это открытый 2D игровой движок, который предназначен для создания визуальных новелл. Игровой движок обладает как стандартными функциями, которые присущи обычным визуальным новеллам, так и рядом функций, чья задача обогатить игровой процесс. 
 
 Одна из главных задач была максимально упростить использование данного продукта. Например, мы сделали интеллектуальную систему чтения XML сценария*, грамотно использовать которую вы сможете уже после прочтения пары статей данной wiki.
